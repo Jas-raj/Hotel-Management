@@ -1,5 +1,4 @@
 # GrandStay Hotel Management
-
 GrandStay is a full-stack hotel operations system for room management, guest/customer records, reservations, payments, housekeeping, employees, drivers, reports, and audit logs.
 
 The project has two deployable applications:
@@ -542,5 +541,6 @@ A room cannot be marked Clean directly while an active housekeeping task exists.
 ### A checkout creates a housekeeping task
 
 This is expected behavior. Checkout processing creates an automatic checkout cleaning task for the released room.
-#   H o t e l - M a n a g e m e n t  
+#   H o t e l - M a n a g e m e n t 
+ 
  
